@@ -233,7 +233,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, eventsFunctionContext.getObjects("Object")[0].getBehavior(eventsFunctionContext.getBehaviorName("Behavior"))._getMouseButton());
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(12483348);
+{isConditionTrue_0 = eventsFunctionContext.getOnceTriggers().triggerOnce(11041396);
 }
 }
 if (isConditionTrue_0) {
